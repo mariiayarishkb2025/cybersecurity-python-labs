@@ -1,0 +1,74 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "image"
+    },
+    {
+      "id": 2,
+      "name": "runtime"
+    },
+    {
+      "id": 3,
+      "name": "secrets"
+    }
+  ],
+  "records": [
+    {
+      "code": "V14-01",
+      "title": "Знахідка контейнерного аудиту 01",
+      "category_id": 1,
+      "value": 6.0,
+      "status": "new"
+    },
+    {
+      "code": "V14-02",
+      "title": "Знахідка контейнерного аудиту 02",
+      "category_id": 2,
+      "value": 8.0,
+      "status": "in_progress"
+    },
+    {
+      "code": "V14-03",
+      "title": "Знахідка контейнерного аудиту 03",
+      "category_id": 3,
+      "value": 9.5,
+      "status": "done"
+    },
+    {
+      "code": "V14-04",
+      "title": "Знахідка контейнерного аудиту 04",
+      "category_id": 1,
+      "value": 4.0,
+      "status": "new"
+    },
+    {
+      "code": "V14-05",
+      "title": "Знахідка контейнерного аудиту 05",
+      "category_id": 2,
+      "value": 7.0,
+      "status": "done"
+    },
+    {
+      "code": "V14-06",
+      "title": "Знахідка контейнерного аудиту 06",
+      "category_id": 3,
+      "value": 5.5,
+      "status": "in_progress"
+    },
+    {
+      "code": "V14-07",
+      "title": "Знахідка контейнерного аудиту 07",
+      "category_id": 1,
+      "value": 3.0,
+      "status": "done"
+    },
+    {
+      "code": "V14-08",
+      "title": "Знахідка контейнерного аудиту 08",
+      "category_id": 2,
+      "value": 6.5,
+      "status": "new"
+    }
+  ]
+}

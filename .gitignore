@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Віртуальне середовище
+.venv/
+venv/
+
+# Кеш Ruff
+.ruff_cache/
+
+# Файли, що створюються програмою (у них хеші паролів та логи входів)
+labs/lab01/data/users.csv
+labs/lab01/data/log.json
+
+# Системні файли та IDE
+.DS_Store
+.idea/
+.vscode/
+
+# ЛР №3: робочий файл SQLite створюється програмою, у Git не додається
+labs/lab03/data/*.sqlite3
+labs/lab03/data/*.sqlite3-*
+labs/lab03/data/*.db
+labs/lab03/data/*.db-*
+
+# ЛР №4: кеш pytest
+.pytest_cache/

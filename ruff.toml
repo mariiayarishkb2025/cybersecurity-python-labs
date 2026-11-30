@@ -1,0 +1,6 @@
+# Налаштування Ruff відповідно до PEP-8
+line-length = 79
+
+[lint]
+# E, W - pycodestyle; F - pyflakes; I - сортування імпортів; N - імена
+select = ["E", "W", "F", "I", "N"]

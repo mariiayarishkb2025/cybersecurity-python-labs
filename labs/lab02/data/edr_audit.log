@@ -1,0 +1,40 @@
+[INFO] Aggregating EDR alerts from labs\lab02\data\edr_alerts.json...
+[INFO] Processed 11 antivirus incident events.
+[ERROR] Unresolved threat on SRV-DB01: CredentialDumping.Demo (Severity=Critical, Action=Detected)
+[ERROR] Unresolved threat on SRV-DB01: Ransomware.Demo (Severity=Critical, Action=Blocked)
+[ERROR] Unresolved threat on WS-005: CredentialDumping.Demo (Severity=Critical, Action=NoAction)
+[ERROR] Unresolved threat on WS-002: SuspiciousPowerShell (Severity=High, Action=Blocked)
+[ERROR] Unresolved threat on WS-002: SuspiciousPowerShell (Severity=High, Action=Ignored)
+[INFO] Aggregated incident matrix saved to labs\lab02\data\edr_summary.csv
+[INFO] Aggregating EDR alerts from labs\lab02\data\edr_alerts.json...
+[INFO] Processed 11 antivirus incident events.
+[ERROR] Unresolved threat on SRV-DB01: CredentialDumping.Demo (Severity=Critical, Action=Detected)
+[ERROR] Unresolved threat on SRV-DB01: Ransomware.Demo (Severity=Critical, Action=Blocked)
+[ERROR] Unresolved threat on WS-005: CredentialDumping.Demo (Severity=Critical, Action=NoAction)
+[ERROR] Unresolved threat on WS-002: SuspiciousPowerShell (Severity=High, Action=Blocked)
+[ERROR] Unresolved threat on WS-002: SuspiciousPowerShell (Severity=High, Action=Ignored)
+[INFO] Aggregated incident matrix saved to labs\lab02\data\edr_summary.csv
+[INFO] Aggregating EDR alerts from labs\lab02\data\edr_alerts.json...
+[INFO] Processed 11 antivirus incident events.
+[ERROR] Unresolved threat on SRV-DB01: CredentialDumping.Demo (Severity=Critical, Action=Detected)
+[ERROR] Unresolved threat on SRV-DB01: Ransomware.Demo (Severity=Critical, Action=Blocked)
+[ERROR] Unresolved threat on WS-005: CredentialDumping.Demo (Severity=Critical, Action=NoAction)
+[ERROR] Unresolved threat on WS-002: SuspiciousPowerShell (Severity=High, Action=Blocked)
+[ERROR] Unresolved threat on WS-002: SuspiciousPowerShell (Severity=High, Action=Ignored)
+[INFO] Aggregated incident matrix saved to labs\lab02\data\edr_summary.csv
+[INFO] Aggregating EDR alerts from labs\lab02\data\edr_alerts.json...
+[INFO] Processed 11 antivirus incident events.
+[ERROR] Unresolved threat on SRV-DB01: CredentialDumping.Demo (Severity=Critical, Action=Detected)
+[ERROR] Unresolved threat on SRV-DB01: Ransomware.Demo (Severity=Critical, Action=Blocked)
+[ERROR] Unresolved threat on WS-005: CredentialDumping.Demo (Severity=Critical, Action=NoAction)
+[ERROR] Unresolved threat on WS-002: SuspiciousPowerShell (Severity=High, Action=Blocked)
+[ERROR] Unresolved threat on WS-002: SuspiciousPowerShell (Severity=High, Action=Ignored)
+[INFO] Aggregated incident matrix saved to labs\lab02\data\edr_summary.csv
+[INFO] Aggregating EDR alerts from labs\lab02\data\edr_alerts.json...
+[INFO] Processed 11 antivirus incident events.
+[ERROR] Unresolved threat on SRV-DB01: CredentialDumping.Demo (Severity=Critical, Action=Detected)
+[ERROR] Unresolved threat on SRV-DB01: Ransomware.Demo (Severity=Critical, Action=Blocked)
+[ERROR] Unresolved threat on WS-005: CredentialDumping.Demo (Severity=Critical, Action=NoAction)
+[ERROR] Unresolved threat on WS-002: SuspiciousPowerShell (Severity=High, Action=Blocked)
+[ERROR] Unresolved threat on WS-002: SuspiciousPowerShell (Severity=High, Action=Ignored)
+[INFO] Aggregated incident matrix saved to labs\lab02\data\edr_summary.csv
