@@ -1,3 +1,3 @@
-STUDENT_NAME = "Яріш Маія Володимирівна"
-GROUP_NAME = "КБ-201)"
+STUDENT_NAME = "Яріш Маpія Володимирівна"
+GROUP_NAME = "КБ-201"
 VARIANT_NUMBER = 14
