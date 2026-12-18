@@ -1,0 +1,5 @@
+source_file,card_index,record_id,observed_at,group,x,y,reason
+page_2.html,17,,2026-10-21,group-1,384,"55,50",порожній record_id
+page_2.html,18,V14-038,2026-02-30,group-2,394,"57,00",observed_at не є реальною датою у форматі YYYY-MM-DD
+page_2.html,19,V14-039,2026-10-21,group-3,-1,"58,50",x не є скінченним невід'ємним числом
+page_2.html,20,V14-040,2026-10-21,group-4,100,помилка,y не є скінченним невід'ємним числом і не є пропуском
